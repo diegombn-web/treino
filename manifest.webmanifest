@@ -1,0 +1,16 @@
+{
+  "name": "Treino em casa",
+  "short_name": "Treino",
+  "description": "Treinos de musculação, corrida, bike, Hyrox, cross e pilates com cronômetro, evolução e exportação para Garmin.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f6f5",
+  "theme_color": "#059669",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
